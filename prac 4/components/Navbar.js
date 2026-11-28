@@ -36,7 +36,7 @@ export default function Navbar() {
   return (
     <header className="site-header">
       <div className="container nav-inner">
-        <Link className="brand" href="/" aria-label="Brightline Studio home"><Mark /><span>brightline<span className="brand-studio">studio</span></span></Link>
+        <Link className="brand" href="/" aria-label="Brightline Studio home"><Mark /><span>brightline<span className="brand-studio">studio</span></span><span className="identity-line">Vansh Meena | 23BCON1705</span></Link>
         <button className="menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="site-navigation" aria-label={menuOpen ? 'Close menu' : 'Open menu'} onClick={() => setMenuOpen((open) => !open)}>
           <span /><span /><span />
         </button>

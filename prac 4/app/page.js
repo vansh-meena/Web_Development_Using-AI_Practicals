@@ -49,6 +49,7 @@ export default function Home() {
           <span className="hero-line hero-line-two" />
         </div>
         <div className="container hero-content">
+          <p className="identity-line">Vansh Meena | 23BCON1705</p>
           <p className="eyebrow hero-eyebrow"><span className="eyebrow-dot" /> Independent design studio · New York / Everywhere</p>
           <h1 className="display-text hero-title">Make your next<br /><span>move</span> unmistakable.</h1>
           <p className="hero-copy">Brightline helps ambitious teams turn complex ideas into clear brands, memorable products, and work that moves people forward.</p>
