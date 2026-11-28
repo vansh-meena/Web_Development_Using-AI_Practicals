@@ -28,6 +28,7 @@ export default function Header({ onReset, disabled }) {
           </span>
           <div>
             <h1 className="header-title">Platypus University Help Center</h1>
+            <h4 className="header-subtitle">Vansh Meena | 23BCON1705</h4>
             <p className="header-subtitle">Ask about admissions, courses, fees, hostels and more</p>
           </div>
         </div>
