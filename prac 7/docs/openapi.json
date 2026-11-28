@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Product Catalogue API",
+    "title": "Product Catalogue API {Vansh Meena | 23BCON1705}",
     "version": "1.0.0",
     "description": "RESTful API for managing a product catalogue. Supports listing with filters, search, pagination and sorting, plus full CRUD on products."
   },
