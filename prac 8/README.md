@@ -12,7 +12,7 @@ Requirements:
 Install dependencies:
 
 ```bash
-npm install
+npm install --prefix client
 ```
 
 Create a `.env` file from `.env.example` when you want to use a MongoDB instance. If `MONGODB_URI` is empty or omitted, the server starts a temporary in-memory database and logs that the data will be lost when the server stops.
