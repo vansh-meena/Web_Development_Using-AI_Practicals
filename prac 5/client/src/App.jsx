@@ -235,6 +235,7 @@ function App() {
     <main className="app-shell">
       <header className="hero">
         <div>
+          <p className="identity-line">Vansh Meena | 23BCON1705</p>
           <p className="eyebrow">PERSONAL WORKSPACE</p>
           <h1>Task manager</h1>
           <p className="hero-copy">Keep the important work moving, one clear next step at a time.</p>
